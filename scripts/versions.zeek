@@ -15,12 +15,6 @@ function php_version_is_affected(version: string): bool
 	local minor = to_count(parts[1]);
 	local patch = to_count(parts[2]);
 
-	# TODO before release: verify affected ranges and first fixed releases
-	# against official PHP advisories/release notes. Synchronize the lower
-	# bound, fixed-patch table, Suricata rules, notice metadata, docs and
-	# tests. The HTTP-affected range starts at 5.4.0. Configured cutoffs
-	# provisionally assume the next patch releases are fixed; unlisted
-	# branches remain candidates.
 	if ( major < 5 || (major == 5 && minor < 4) )
 		return F;
 

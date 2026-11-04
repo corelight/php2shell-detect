@@ -177,8 +177,6 @@ The version rules are software-inventory signals. Header names are matched
 case-insensitively, and the body rule recognizes a phpinfo-shaped HTML
 heading. Both use the [provisional version cutoffs](#php-version-inventory)
 above; missing or rewritten banners and vendor backports limit their accuracy.
-**TODO before release:** Verify both rules' affected ranges and first fixed
-releases against official PHP advisories and release notes.
 
 Each version rule limits alerts to one per server IP per hour, across clients,
 ports, and advertised versions. They inspect responses, so `track by_src`

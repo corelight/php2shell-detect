@@ -30,8 +30,7 @@ export {
 	option php_version_notice_interval = 1 hr;
 
 	## Branch -> first provisionally fixed patch number. Unlisted branches
-	## remain candidates. TODO before release: verify these assumed cutoffs.
-	## Assumes next patch after each latest stable release on 2026-10-18.
+	## remain candidates.
 	const php_fixed_patch_versions = table(
 		["8.2"] = 35,
 		["8.3"] = 36,
